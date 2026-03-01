@@ -13,5 +13,5 @@ keywords = ["bitcoin", "opreturn", "filters"]
 bdk_wallet = "2.3.0"
 clap = { version = "4.5.53", features = ["derive"] }
 bdk_esplora = { version = "0.22.1", default-features = false, features = ["blocking-https-rustls"] }
-thiserror = "2.0.17"
+thiserror = "2.0.18"
 anyhow = "1.0.100"
